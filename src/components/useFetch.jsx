@@ -11,7 +11,7 @@ const useFetch = (url) => {
                 if (!rawData.ok) throw new Error("Failed to fetch")
                 const data = await rawData.json()
                 setData(data)
-                // console.log("Fetched data",data)
+                console.log("Fetched data")
                 setError(null)
             } catch (err) {
                 console.log(err)
